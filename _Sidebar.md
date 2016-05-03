@@ -8,6 +8,7 @@
 - [Shortcake shortcode UI](https://github.com/methnen/m-chart/wiki/Shortcake-shortcode-UI)
 - [CSV importing/exporting](https://github.com/methnen/m-chart/wiki/csv-importing-exporting)
 - [Settings](https://github.com/methnen/m-chart/wiki/Settings/)
+- [Themes](https://github.com/methnen/m-chart/wiki/Themes)
 
 **Developer Documentation**
 
