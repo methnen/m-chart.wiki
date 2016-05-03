@@ -12,7 +12,7 @@ An M Chart theme can be added to you current them by creating a `m-chart-highcha
 
 Then add a theme file to the directory (e.g. `/wp-content/themes/twentyfifteen/m-chart-highcharts-themes/limeaid.php`)
 
-Example theme:
+**Example theme code:**
 ```php
 <?php
 
@@ -30,7 +30,7 @@ return array(
 	),
 );
 ```
-[Download Theme](https://methnen.com/misc/m-chart/m-chart-limeaid-theme.php)
+[Download Example Theme](https://methnen.com/misc/m-chart/m-chart-limeaid-theme.php)
 
 Themes can contain any Highcharts settings you might want to change the defaults on, though colors are the obvious choice and the themes that ship with M Chart are all color only themes.
 
