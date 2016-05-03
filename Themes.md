@@ -10,8 +10,9 @@ Default themes:
 
 An M Chart theme can be added to you current them by creating a `m-chart-highcharts-themes` directory inside of your theme directory.
 
-Then add a theme file.
+Then add a theme file to the directory (e.g. `/wp-content/themes/twentyfifteen/m-chart-highcharts-themes/limeaid.php`)
 
+Example theme:
 ```php
 <?php
 
