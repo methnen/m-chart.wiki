@@ -1,0 +1,30 @@
+**Available in M Chart v.1.2+**
+
+M Chart now has a themes which are default settings that you can specify per chart.
+
+An M Chart theme can be added to you current them by creating a `m-chart-highcharts-themes` directory inside of your theme directory.
+
+Then add a theme file.
+
+```php
+<?php
+
+/**
+ * Theme Name: Limeaid
+ */
+
+return array(
+	'colors' => array(
+		'#59a80f',
+		'#9ed54c',
+		'#c4ed68',
+		'#e2ff9e',
+		'#f0F2dd',
+	),
+);
+```
+[Download Theme](https://methnen.com/misc/m-chart/m-chart-limeaid-theme.php)
+
+Themes can contain any Highcharts settings you might want to change the defaults on, though colors are the obvious choice and the themes that ship with M Chart are all color only themes.
+
+See the [Highcharts API](http://api.highcharts.com/highcharts) reference for all the possibilities.
