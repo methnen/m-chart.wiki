@@ -8,7 +8,7 @@ Default themes:
 * Highcharts 3.x
 * Highcharts 2.x
 
-An M Chart theme can be added to you current them by creating a `m-chart-highcharts-themes` directory inside of your theme directory.
+An M Chart theme can be added to you current WordPress theme by creating a `m-chart-highcharts-themes` directory inside of your theme directory.w
 
 Then add a theme file to the directory (e.g. `/wp-content/themes/twentyfifteen/m-chart-highcharts-themes/limeaid.php`)
 
