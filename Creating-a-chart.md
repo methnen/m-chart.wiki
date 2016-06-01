@@ -32,7 +32,7 @@ Highcharts pads the bottom of the graph and you end up with negative values in t
 
 ![Fixed Y Axis Minimum](https://methnen.com/misc/m-chart/y-axis-min-fixed-example.png)
 
-<a name="#vertical-axis-minimum-note"></a>**Note:** In M Chart version 1.4 and later the **Force vertical axis minimum:** option takes a user defineable value (i.e. -20). Highcharts will round down from the defined value to the next displayable tick mark and set the vertical axis minimum to that value.
+<a name="vertical-axis-minimum-note"></a>**Note:** In M Chart version 1.4 and later the **Force vertical axis minimum:** option takes a user defineable value (i.e. -20). Highcharts will round down from the defined value to the next displayable tick mark and set the vertical axis minimum to that value.
 
 Pie charts are simpler since they can only ever have one set of data in them.  Here's an example pie chart illustrating pickle popularity by type (according to my wild guess):
 
