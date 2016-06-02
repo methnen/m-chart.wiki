@@ -4,7 +4,7 @@ M Chart now has a themes which are default settings that you can specify per cha
 
 Default themes:
 * Highcharts 4.x (Default)
-* Color Blind Safe ([Looking for suggestions on improvements](https://github.com/methnen/m-chart/issues))
+* Color Blind Safe
 * Highcharts 3.x
 * Highcharts 2.x
 
