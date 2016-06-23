@@ -27,11 +27,13 @@ The Javascript should have the Highcharts `chart` object available to it and can
 		- The WP ID of the chart post
 	- `$args`
 		- The arguments that were passed to the `get_chart` method
+	- `$instance` **Available in M Chart v.1.4.1+**
+		- The instance (integer) of the current chart used with the $post_id value to build the ID of the current chart (e.g. `'#m-chart-' . $post_id . '-' + $instance`)
 
 Example:
 
 ```php
-function m_chart_post_render_javascript( $post_id, $args ) {
+function action_m_chart_post_render_javascript( $post_id, $args, $instance ) {
 	?>
 	chart.renderer.image('http://domain.com/img/logo.svg', 11, 10, 106, 16).add();
 	<?php
