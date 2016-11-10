@@ -17,3 +17,23 @@ Then wherever the shortcode was placed you get a nicely rendered Chart on the fr
 And it even works well on mobile:
 
 ![Hello world front end mobile](https://methnen.com/misc/m-chart/hello-world-front-end-mobile.png)
+
+##Image
+
+If you wish to force the shortcode to use the PNG version of a chart you can the `show="image"` attribute to the shortcode:
+
+```
+[chart id="134" show="image"]
+```
+
+##HTML Table
+
+**Available in M Chart v.1.5+**
+
+In some cases you may want to output the raw data in an HTML table. In those cases you can do so by adding `show="table"` to the shortcode:
+
+```
+[chart id="134" show="table"]
+```
+
+This will output a basic HTML table that matches the data in the Chart.
