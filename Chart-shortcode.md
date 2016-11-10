@@ -4,7 +4,7 @@ Once you've got a chart you want to use in a post make sure you've published it.
 
 You'll notice an Image field and View button to the right of the Shortcode field. Every time you update your chart post a high resolution PNG copy will be generated as well.
 
-The shortcode is smart enough that it will use the image version in situations where the Javascript version will not work. The best example of that is in your RSS or Atom feeds or as of v.1.5 when an AMP page is being displayed via the [AMP plugin](https://wordpress.org/plugins/amp/).
+The shortcode is smart enough that it will use the image version in situations where the Javascript version will not work. The best example of that is in your RSS or Atom feeds **or as of v.1.5 when an AMP page is being displayed via the [AMP plugin](https://wordpress.org/plugins/amp/)**.
 
 The copied shortcode can then be pasted into your other post types:
 
