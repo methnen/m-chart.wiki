@@ -16,9 +16,6 @@ Items I'd like to address in future versions:
 		- http://www.highcharts.com/maps/demo
 			- This one especially will require some implementation/UI thought as it'll likely need very different treatment than Highcharts and Highstock
 3. Use iframes to embed the JS version of chart inside of a post
-	- Admin ajax URLs perhaps?
 4. External embeds
 	- Allow charts to be embedded on external sites if the site owner wishes to allow this
 	- The iframe stuff is related to this and likely necessary in order to support this
-5. Responsive charts (where the height AND width are responsive instead of just the width)
-	- While the responsive width charts are actually pretty good and may still be the best solution, given how compressing line charts can make them unreadable, this is still at least worth looking into.
