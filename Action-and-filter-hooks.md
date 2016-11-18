@@ -40,7 +40,7 @@ function action_m_chart_post_render_javascript( $post_id, $args, $instance ) {
 	<?php
 }
 
-add_action( 'm_chart_post_render_javascript', 'action_m_chart_post_render_javascript', 10, 2 );
+add_action( 'm_chart_post_render_javascript', 'action_m_chart_post_render_javascript', 10, 3 );
 ```
 
 ### `m_chart_admin_footer_javascript` <a name="admin_footer_javascript"></a> ###
