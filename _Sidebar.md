@@ -17,6 +17,4 @@
 
 [Misc (Reviews, Wesbites, Etc...)](https://github.com/methnen/m-chart/wiki/Misc-(Reviews,-Wesbites,-Etc...))
 
-[Future development plans](https://github.com/methnen/m-chart/wiki/Future-development-plans)
-
 [License](https://github.com/methnen/m-chart/wiki/License)
