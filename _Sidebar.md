@@ -15,7 +15,7 @@
 - [Action and filter hooks](https://github.com/methnen/m-chart/wiki/Action-and-filter-hooks)
 - [Javascript events](https://github.com/methnen/m-chart/wiki/javascript-events)
 
-[Misc](https://github.com/methnen/m-chart/wiki/Misc)
+[Misc (Reviews, Wesbites, Etc...)](https://github.com/methnen/m-chart/wiki/Misc-(Reviews,-Wesbites,-Etc...))
 
 [Future development plans](https://github.com/methnen/m-chart/wiki/Future-development-plans)
 
