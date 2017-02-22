@@ -10,3 +10,7 @@
 	![Bar Chart](https://methnen.com/misc/m-chart/bar.png)
 6. Pie <a name="pie"></a>
 	![Pie Chart](https://methnen.com/misc/m-chart/pie.png)
+7. Scatter <a name="scatter"></a>
+	![Pie Chart](https://methnen.com/misc/m-chart/scatter.png)
+8. Bubble <a name="bubble"></a>
+	![Pie Chart](https://methnen.com/misc/m-chart/bubble.png)
