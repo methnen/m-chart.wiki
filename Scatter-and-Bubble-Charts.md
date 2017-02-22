@@ -17,3 +17,5 @@ You'll note in the above case that I've actually got two matching types of data 
 Bubble chart data should be arranged in three columns or rows with a label column or row of some type:
 
 ![Bubble Chart Data](https://methnen.com/misc/m-chart/bubble-chart-data.png)
+
+If you'd like to play with the actual data you see above you can download the [Example charts](https://github.com/methnen/m-chart/wiki/example-charts) file and import that into your WordPress install.
