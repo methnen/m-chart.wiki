@@ -4,8 +4,7 @@
 
 - [Types of charts](https://github.com/methnen/m-chart/wiki/Types-of-charts)
 - [Creating a chart](https://github.com/methnen/m-chart/wiki/creating-a-chart)
-	- [Scatter](https://github.com/methnen/m-chart/wiki/scatter)
-	- [Bubble](https://github.com/methnen/m-chart/wiki/bubble)
+	- [Scatter and Bubble](https://github.com/methnen/m-chart/wiki/Scatter-and-Bubble-Charts)
 - [Example charts](https://github.com/methnen/m-chart/wiki/example-charts)
 - [Chart shortcode](https://github.com/methnen/m-chart/wiki/chart-shortcode)
 - [Shortcake shortcode UI](https://github.com/methnen/m-chart/wiki/Shortcake-shortcode-UI)
