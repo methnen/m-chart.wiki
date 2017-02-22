@@ -14,3 +14,5 @@
 	![Pie Chart](https://methnen.com/misc/m-chart/scatter-fixed.png)
 8. Bubble <a name="bubble"></a>
 	![Pie Chart](https://methnen.com/misc/m-chart/bubble-fixed.png)
+
+If you'd like to play with the actual data you see above you can download the [Example charts](https://github.com/methnen/m-chart/wiki/example-charts) file and import that into your WordPress install.
