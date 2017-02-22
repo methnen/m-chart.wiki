@@ -13,4 +13,4 @@
 7. Scatter <a name="scatter"></a>
 	![Pie Chart](https://methnen.com/misc/m-chart/scatter-fixed.png)
 8. Bubble <a name="bubble"></a>
-	![Pie Chart](https://methnen.com/misc/m-chart/bubble-bubble.png)
+	![Pie Chart](https://methnen.com/misc/m-chart/bubble-fixed.png)
