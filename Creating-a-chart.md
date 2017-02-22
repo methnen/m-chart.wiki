@@ -45,3 +45,7 @@ The spreadsheet for this data set is quite simple:
 Pie charts also have simplified chart options:
 
 ![Pie Settings](https://methnen.com/misc/m-chart/pie-settings.png)
+
+See additional instructions for [Scatter and Bubble Charts](https://github.com/methnen/m-chart/wiki/Scatter-and-Bubble-Charts).
+
+If you'd like to play with the actual data you see above you can download the [Example charts](https://github.com/methnen/m-chart/wiki/example-charts) file and import that into your WordPress install.
