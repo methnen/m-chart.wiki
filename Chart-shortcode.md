@@ -37,3 +37,13 @@ In some cases you may want to output the raw data in an HTML table. In those cas
 ```
 
 This will output a basic HTML table that matches the data in the Chart.
+
+##Share HTML
+
+**Available in M Chart v.1.6+**
+
+Version 1.6 added iframe embeds. If you've enabled that feature in the settings and you want to make it easier for visitors to embed your charts in their own sites you can use the `share="show"` attribute to include the embed code in a selectable text area under the chart:
+
+```
+[chart id="134" share="show"]
+```
