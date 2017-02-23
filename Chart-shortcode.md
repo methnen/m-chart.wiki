@@ -47,3 +47,5 @@ Version 1.6 added iframe embeds. If you've enabled that feature in the settings 
 ```
 [chart id="134" share="show"]
 ```
+
+![Chart with Share attribute](https://methnen.com/misc/m-chart/share.png)
