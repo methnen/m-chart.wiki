@@ -45,7 +45,7 @@ This allows you to manipulate the canvas context before it is turned into an ima
 The m_chart_admin object is available to your Javascript at this point which has the following items (among others) available to it depending on the time your code triggers:
 
 - post_id
-- $spreadsheet
+- $spreadsheets
 - canvas
 - canvas_context
 
