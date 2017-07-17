@@ -1,6 +1,6 @@
 **Available in M Chart v.1.2+**
 
-M Chart now has a themes which are default settings that you can specify per chart.
+M Chart now has themes which are default settings that you can specify per chart.
 
 Default themes:
 * Highcharts 4.x (Default)
