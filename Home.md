@@ -1,6 +1,6 @@
 Welcome to the M Chart wiki!
 
-##[PLUGIN NEWS ALERT: PLEASE READ!](https://github.com/methnen/m-chart/issues/105)##
+### PLUGIN NEWS ALERT: [PLEASE READ!](https://github.com/methnen/m-chart/issues/105)
 
 Check out some [examples](https://github.com/methnen/m-chart/wiki/Types-of-charts) of the types of charts you can build with M Chart.
 
