@@ -14,4 +14,4 @@ M Chart now has a settings panel where you can specify a few things.
 
 **† Only available when using the Highcharts library**
 
-![M Chart Settings](https://methnen.com/misc/m-chart/m-chart-settings-admin.png)
+![M Chart Settings](https://methnen.com/misc/m-chart/m-chart-settings-admin-new.png)
