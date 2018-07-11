@@ -1,4 +1,4 @@
-**Start with Version 1.7** M Chart supports two graphing libraries.
+Starting with **Version 1.7** M Chart supports two graphing libraries.
 
 ### Chart.js
 
