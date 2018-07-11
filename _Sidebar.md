@@ -2,6 +2,7 @@
 
 **User Documentation**
 
+- [Libraries](https://github.com/methnen/m-chart/wiki/Libraries)
 - [Types of charts](https://github.com/methnen/m-chart/wiki/Types-of-charts)
 - [Creating a chart](https://github.com/methnen/m-chart/wiki/creating-a-chart)
 	- [Scatter and Bubble](https://github.com/methnen/m-chart/wiki/Scatter-and-Bubble-Charts)
