@@ -10,7 +10,7 @@ Starting with **Version 1.7** M Chart supports two graphing libraries.
 
 ### Highcharts
 
-[Highcharts](https://www.highcharts.com) is an optional library you can activate by installing the [M Chart Highcharts Library](https://github.com/methnen/m-chart-highcharts-library/raw/master/plugin.zip) plugin. Using the Highcharts library enables some addition chart types:
+[Highcharts](https://www.highcharts.com) is an optional library you can activate by installing the [M Chart Highcharts Library](https://github.com/methnen/m-chart-highcharts-library/) plugin. Using the Highcharts library enables some addition chart types:
 - Spline
 - Area
 - Scatter
