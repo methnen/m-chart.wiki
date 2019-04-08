@@ -78,17 +78,17 @@ add_action( 'm_chart_admin_footer_javascript', 'action_m_chart_admin_footer_java
 
 ### `m_chart_chart_args` ###
 
-This filter hook is triggered after all of the Highcharts chart args for a given chart have been generated.
+This filter hook is triggered after all of the Highcharts/Chart.js chart args for a given chart have been generated.
 
 This hook is useful for changing the behavior of the plugin in regards to how it displays/functions.
 
 You could reformat the tooltips for instance, or you could modify axis title text.  You could also add arguments to the chart args that M Chart doesn't use by default like change the colors used to render the chart.
 
-See the [Highcharts API](http://api.highcharts.com/highcharts) reference for all the possibilities.
+See the [Highcharts API](http://api.highcharts.com/highcharts) and [Chart.js Docs](https://www.chartjs.org/docs/latest/) references for all the possibilities.
 
 - Arguments
 	- `$chart_args`
-		- The Highcharts chart args for the chart
+		- The Highcharts/Chart.js chart args for the chart
 	- `$post`
 		- The WP post object for the chart
 	- `$post_meta`
