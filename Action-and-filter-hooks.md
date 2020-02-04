@@ -141,12 +141,12 @@ See the [Highcharts API](http://api.highcharts.com/highcharts) reference for all
 Example:
 
 ```php
-function m_chart_chart_args( $chart_options, $library ) {
+function filter_m_chart_chart_options( $chart_options, $library ) {
 	$chart_options['lang']['decimalPoint'] = ',';
 
 	return $chart_options;
 }
 
-add_filter( 'm_chart_chart_args', 'filter_m_chart_chart_args', 10, 2 );
+add_filter( 'm_chart_chart_options', 'filter_m_chart_chart_options', 10, 2 );
 
 ````
