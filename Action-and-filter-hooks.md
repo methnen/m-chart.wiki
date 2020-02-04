@@ -99,7 +99,7 @@ See the [Highcharts API](http://api.highcharts.com/highcharts) and [Chart.js Doc
 Example:
 
 ```php
-function m_chart_chart_args( $chart_args, $post, $post_meta, $args ) {
+function filter_m_chart_chart_args( $chart_args, $post, $post_meta, $args ) {
 	$chart_args['colors'] = array(
 		'#2f7ed8',
 		'#0d233a',
