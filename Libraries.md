@@ -2,7 +2,7 @@ Starting with **Version 1.7** M Chart supports two graphing libraries.
 
 ### Chart.js
 
-[Chart.js](https://www.chartjs.org) is the default library and is fully GPL compatible.
+[Chart.js](https://www.chartjs.org) is the default library and is fully GPL compatible and licensed under an [MIT](https://github.com/chartjs/Chart.js/blob/master/LICENSE.md) license which is the same license M Chart is licensed under.
 
 ### Highcharts
 
