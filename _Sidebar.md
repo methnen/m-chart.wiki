@@ -8,7 +8,6 @@
 	- [Scatter and Bubble](https://github.com/methnen/m-chart/wiki/Scatter-and-Bubble-Charts)
 - [Example charts](https://github.com/methnen/m-chart/wiki/example-charts)
 - [Chart shortcode](https://github.com/methnen/m-chart/wiki/chart-shortcode)
-- [Shortcake shortcode UI](https://github.com/methnen/m-chart/wiki/Shortcake-shortcode-UI)
 - [CSV importing/exporting](https://github.com/methnen/m-chart/wiki/csv-importing-exporting)
 - [Settings](https://github.com/methnen/m-chart/wiki/Settings/)
 - [Themes](https://github.com/methnen/m-chart/wiki/Themes)
