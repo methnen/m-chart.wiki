@@ -34,7 +34,9 @@ Highcharts pads the bottom of the graph and you end up with negative values in t
 
 <a name="vertical-axis-minimum-note"></a>**Note:** In M Chart version 1.4 and later the **Force vertical axis minimum:** option takes a user defineable value (i.e. -20). Highcharts will round down from the defined value to the next displayable tick mark and set the vertical axis minimum to that value.
 
-Pie charts are simpler since they can only ever have one set of data in them.  Here's an example pie chart illustrating pickle popularity by type (according to my wild guess):
+## Pie and Polar Charts
+
+Pie and Polar charts are simpler since they can only ever have one set of data in them.  Here's an example pie chart illustrating pickle popularity by type (according to my wild guess):
 
 ![Pie Chart](https://methnen.com/misc/m-chart/pie.png)
 
@@ -46,6 +48,8 @@ Pie charts also have simplified chart options:
 
 ![Pie Settings](https://methnen.com/misc/m-chart/pie-settings.png)
 
-See additional instructions for [Scatter and Bubble Charts](https://github.com/methnen/m-chart/wiki/Scatter-and-Bubble-Charts).
+See additional instructions for [Scatter and Bubble Charts](https://github.com/methnen/m-chart/wiki/Scatter-and-Bubble-Charts) and [Radar and Radar Area Charts](https://github.com/methnen/m-chart/wiki/Radar-and-Radar-Area-Charts).
 
-If you'd like to play with the actual data you see above you can download the [Example charts](https://github.com/methnen/m-chart/wiki/example-charts) file and import that into your WordPress install.
+## Example Charts
+
+If you'd like to play with some example charts you can download either the [Chart.js](https://methnen.com/misc/m-chart/m-chart-example-charts-chartjs.zip) or [Highcharts](https://methnen.com/misc/m-chart/m-chart-example-charts-highcharts.zip) example files and import them using the [WordPress Importer](https://wordpress.org/plugins/wordpress-importer/) plugin.
