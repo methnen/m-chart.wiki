@@ -51,6 +51,7 @@ return array(
 	),
 );
 ```
+[Download Example Chart.js Theme](https://methnen.com/misc/m-chart/m-chart-limeaid-theme.zip)
 
 Chart.js does colors and point styles in a way that requires treating them a bit differently from other options. Because of this Chart.js themes have two special values you'll want to use most of the time 'colors' and 'points' like shown in the example above.
 
