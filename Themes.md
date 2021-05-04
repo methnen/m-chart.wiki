@@ -44,7 +44,7 @@ return array(
 		),
 		array(
 			'point' => array(
-				// Up Triangle
+				// Triangle
 				'pointStyle' => 'triangle',
 			),
 		),
