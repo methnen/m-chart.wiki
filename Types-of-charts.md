@@ -1,8 +1,8 @@
 ## Line
-![Line Chart Chart.js](https://methnen.com/misc/m-chart/line-chartjs.png)![Line Chart Highcharts](https://methnen.com/misc/m-chart/line-highcharts.png)
+![Line Chart Chart.js](https://methnen.com/misc/m-chart/line-chartjs.png)
 
 ## Spline
-![Spline Chart](https://methnen.com/misc/m-chart/spline.png)
+![Spline Chart](https://methnen.com/misc/m-chart/spline-chartjs.png)
 
 ## Area
 ![Area Chart](https://methnen.com/misc/m-chart/area.png)
