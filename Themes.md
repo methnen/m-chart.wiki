@@ -1,13 +1,15 @@
 M Chart now has themes which are default settings that you can specify per chart.
 
-**Available in M Chart v1.8+ (When using Chart.js Library)**
+## Chart.js Themes
+
+**Available in M Chart v1.8+**
 
 Default themes:
 * Chart.js (Default)
 * Color Blind Safe
 * Highcharts 4.x
 
-An M Chart Highcharts theme can be added to you current WordPress theme by creating a `m-chart-highcharts-themes` directory inside of your theme directory.
+An M Chart Chart.js theme can be added to you current WordPress theme by creating a `m-chart-chartjs-themes` directory inside of your theme directory.
 
 Then add a theme file to the directory (e.g. `/wp-content/themes/twentyfifteen/m-chart-chartjs-themes/limeaid.php`)
 
@@ -57,6 +59,8 @@ These options get pulled out by the plugin and get applied to the chart right be
 Themes can contain any Chart.js settings you might want to change the defaults on, though colors are the obvious choice.  The themes that ship with M Chart are all color or point only themes.
 
 See the [Chart.js Docs](https://www.chartjs.org/docs/latest/) reference for all the possibilities.
+
+## Highcharts Themes
 
 **Available in M Chart v.1.2+ (When using the Highcharts Library)**
 
