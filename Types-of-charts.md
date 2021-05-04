@@ -1,5 +1,5 @@
 ## Line
-![Line Chart](https://methnen.com/misc/m-chart/line.png)
+![Line Chart Chart.js](https://methnen.com/misc/m-chart/line-chartjs.png)![Line Chart Highcharts](https://methnen.com/misc/m-chart/line-highcharts.png)
 
 ## Spline
 ![Spline Chart](https://methnen.com/misc/m-chart/spline.png)
