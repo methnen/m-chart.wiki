@@ -2,4 +2,4 @@ There is no built in functionality for duplicating charts. However, there are ma
 
 This plugin in particular is known to work well with M Chart:
 
-[Duplicate post](https://wordpress.org/plugins/duplicate-post/)
+[Yoast Duplicate Post](https://wordpress.org/plugins/duplicate-post/)
