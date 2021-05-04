@@ -92,7 +92,7 @@ return array(
 	),
 );
 ```
-[Download Example Theme](https://methnen.com/misc/m-chart/m-chart-limeaid-theme.zip)
+[Download Example Highcharts Theme](https://methnen.com/misc/m-chart/m-chart-limeaid-theme.zip)
 
 Themes can contain any Highcharts settings you might want to change the defaults on, though colors are the obvious choice.  The themes that ship with M Chart are all color only themes.
 
