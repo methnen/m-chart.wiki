@@ -14,6 +14,26 @@ The meta array has already been cleaned and validated at the time the action is 
 	- `$parsed_meta`
 		- The cleaned and parsed meta array for the chart
 
+### `m_chart_get_chart_start` ###
+
+This is an action that is triggered at the very start of chart being retrieved.
+
+- Arguments
+	- `$post_id`
+		- The WP ID of the chart post
+	- `$args`
+		- An array of base args that are used in the `get_chart` function
+
+### `m_chart_get_chart_end` ###
+
+This is an action that is triggered at the very end of a chart being retrieved and the code necessary to display the chart has been built.
+
+- Arguments
+	- `$post_id`
+		- The WP ID of the chart post
+	- `$args`
+		- An array of base args that are used in the `get_chart` function
+
 ### `m_chart_post_render_javascript` ###
 
 This is an action that is triggered when generating the Javascript and HTML used to render a chart.
@@ -43,7 +63,7 @@ function action_m_chart_post_render_javascript( $post_id, $args, $instance ) {
 add_action( 'm_chart_post_render_javascript', 'action_m_chart_post_render_javascript', 10, 3 );
 ```
 
-### `m_chart_admin_footer_javascript` <a name="admin_footer_javascript"></a> ###
+### `m_chart_admin_footer_javascript` ###
 
 **Available in M Chart v.1.1+**
 
@@ -71,7 +91,6 @@ function action_m_chart_admin_footer_javascript() {
 }
 
 add_action( 'm_chart_admin_footer_javascript', 'action_m_chart_admin_footer_javascript' );
-
 ```
 
 ## Filter Hooks ##
@@ -117,8 +136,37 @@ function filter_m_chart_chart_args( $chart_args, $post, $post_meta, $args ) {
 }
 
 add_filter( 'm_chart_chart_args', 'filter_m_chart_chart_args', 10, 4 );
-
 ````
+
+### `m_chart_chart_template` ###
+
+This filter hook is triggered when retreiving the chart template used to build the code needed to display a chart.
+
+- Arguments
+	- `$template`
+		- The template used to build the code needed to display a chart
+	- `$library`
+		- The active library
+
+### `m_chart_share_template` ###
+
+This filter hook is triggered when retreiving the chart template used to display a sharing embed version of a chart.
+
+- Arguments
+	- `$template`
+		- The template used to build the code needed to display a chart
+	- `$library`
+		- The active library
+		
+### `m_chart_iframe_scripts` ###
+
+This filter hook is triggered when displaying an iframe embed of a chart and lets you load additional scripts that might be needed to properly display a given chart
+
+- Arguments
+	- `$scripts`
+		- An array of handles that match enqueued scripts that you want loaded in the iframe
+	- `$post_id`
+		- The WP ID of the chart post
 
 ### `m_chart_chart_options` ###
 
@@ -136,7 +184,7 @@ See the [Highcharts API](http://api.highcharts.com/highcharts) reference for all
 	- `$chart_options`
 		- The Highcharts options
 	- `$library`
-		- The active library (will aways be 'highcharts' until we support more libraries)
+		- The active library
 
 Example:
 
@@ -148,5 +196,79 @@ function filter_m_chart_chart_options( $chart_options, $library ) {
 }
 
 add_filter( 'm_chart_chart_options', 'filter_m_chart_chart_options', 10, 2 );
-
 ````
+
+### `filter_m_chart_chartjs_colors` ###
+
+**Available in M Chart v.1.8+**
+
+This is a filter that is triggered when building a Chart.js chart's args and happens immediately after the theme's colors are pulled and allows you to override the colors.
+
+- Arguments
+	- `$colors`
+		- The array of colors
+	- `$post`
+		- The post object of the current chart
+
+```php
+function filter_m_chart_chartjs_colors( $colors, $post ) {
+	if ( 45 != $post->ID ) {
+		return $colors;
+	}
+	
+	return array(
+		'#59a80f',
+		'#9ed54c',
+		'#c4ed68',
+		'#e2ff9e',
+		'#f0F2dd',
+	);
+}
+
+add_action( 'm_chart_chartjs_colors', 'filter_m_chart_chartjs_colors', 10, 2 );
+```
+
+### `m_chart_chartjs_points` ###
+
+**Available in M Chart v.1.8+**
+
+This is a filter that is triggered when building a Chart.js chart's args and happens immediately after the theme's points are pulled and allows you to override the points.
+
+- Arguments
+	- `$points`
+		- The array of points
+	- `$post`
+		- The post object of the current chart
+
+```php
+function filter_m_chart_chartjs_points( $points, $post ) {
+	if ( 45 != $post->ID ) {
+		return $points;
+	}
+	
+	return array(
+		array(
+			'point' => array(
+				// Circle
+				'pointStyle' => 'circle',
+			),
+		),
+		array(
+			'point' => array(
+				// Square
+				'pointStyle' => 'rect',
+			),
+		),
+		array(
+			'point' => array(
+				// Triangle
+				'pointStyle' => 'triangle',
+			),
+		),
+	);
+}
+
+add_action( 'm_chart_chartjs_points', 'filter_m_chart_chartjs_points', 10, 2 );
+```
+
+See the [Chart.js Docs](https://www.chartjs.org/docs/latest/) references for all the possibilities.
