@@ -1,8 +1,8 @@
-There are two Javascript events that occur when a Highcharts chart is rendering.  One occurs immediately before the chart renders and one immediately after.  These are carried out using the jQuery custom events functionality.
+There are two Javascript events that occur when a chart is rendering.  One occurs immediately before the chart renders and one immediately after.  These are carried out using the jQuery custom events functionality.
 
 ### `render_start` ###
 
-`render_start` occurs immediately before a Highcharts chart starts rendering.  
+`render_start` occurs immediately before a chart starts rendering.  
 
 The event has the chart's WordPress post ID value available to it, which in turn would allow you to manipulate the `m_chart_highcharts_ID` object or the container divs that the chart will render inside of.
 
@@ -16,7 +16,7 @@ $( '.m-chart' ).on( 'render_start', function( event ){
 
 ### `render_done` ###
 
-`render_done` occurs immediately after a Highcharts chart has finished rendering.  
+`render_done` occurs immediately after a chart has finished rendering.  
 
 The event has the chart's WordPress post ID value available to it and more importantly the Highcharts chart object.  
 
