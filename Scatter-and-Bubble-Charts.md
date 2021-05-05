@@ -18,4 +18,6 @@ Bubble chart data should be arranged in three columns or rows with a label colum
 
 ![Bubble Chart Data](https://methnen.com/misc/m-chart/bubble-chart-data.png)
 
-If you'd like to play with the actual data you see above you can download the [Example charts](https://github.com/methnen/m-chart/wiki/example-charts) file and import that into your WordPress install.
+## Example Charts
+
+If you'd like to play with some example charts you can download either the [Chart.js Example Files Export](https://methnen.com/misc/m-chart/m-chart-example-charts-chartjs.zip) or [Highcharts  Example Files Export](https://methnen.com/misc/m-chart/m-chart-example-charts-highcharts.zip) and import them using the [WordPress Importer](https://wordpress.org/plugins/wordpress-importer/) plugin.
