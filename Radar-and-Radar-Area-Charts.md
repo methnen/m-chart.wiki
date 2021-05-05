@@ -14,9 +14,9 @@ Radar chart data should be arranged in the same way you arrange Pie chart data:
 
 You'll note in the above case that I've actually got three matching types of data split into groupings of Overall, Male and Female which illustrates how the multiple sheet controls can be useful.
 
-Bubble chart data should be arranged in three columns or rows with a label column or row of some type:
+Which results in a chart that looks like this:
 
-![Bubble Chart Data](https://methnen.com/misc/m-chart/bubble-chart-data.png)
+![Radar Chart](https://methnen.com/misc/m-chart/radar-chartjs.png)
 
 ## Example Charts
 
