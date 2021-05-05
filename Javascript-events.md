@@ -18,7 +18,9 @@ $( '.m-chart' ).on( 'render_start', function( event ){
 
 `render_done` occurs immediately after a chart has finished rendering.  
 
-The event has the chart's WordPress post ID and INSTANCE values available to it and more importantly the Highcharts chart object. Chart.js don't pass the chart object but it can be modified via a different method (see example).  
+The event has the chart's WordPress post ID and INSTANCE values available to it, and in the case of Highcharts the chart object. 
+
+Chart.js don't pass the chart object but it can be modified via a different method (see example).  
 
 The M Chart admin panel Javascript uses this event to generate the high resolution PNG version of the graph.  However, it could be used to manipulate the chart object however you wished.
 
