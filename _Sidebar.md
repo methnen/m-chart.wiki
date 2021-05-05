@@ -6,7 +6,7 @@
 - [Types of charts](https://github.com/methnen/m-chart/wiki/Types-of-charts)
 - [Creating a chart](https://github.com/methnen/m-chart/wiki/creating-a-chart)
 	- [Scatter and Bubble](https://github.com/methnen/m-chart/wiki/Scatter-and-Bubble-Charts)
-	- [Radar and Radar Area Charts](https://github.com/methnen/m-chart/wiki/Radar-and-Radar-Area-Charts)
+	- [Radar and Radar Area](https://github.com/methnen/m-chart/wiki/Radar-and-Radar-Area-Charts)
 - [Example charts](https://github.com/methnen/m-chart/wiki/example-charts)
 - [Chart shortcode](https://github.com/methnen/m-chart/wiki/chart-shortcode)
 - [CSV importing/exporting](https://github.com/methnen/m-chart/wiki/csv-importing-exporting)
