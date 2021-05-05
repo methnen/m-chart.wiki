@@ -21,4 +21,4 @@
 
 [Misc (Reviews, Wesbites, Etc...)](https://github.com/methnen/m-chart/wiki/Misc-(Reviews,-Wesbites,-Etc...))
 
-[License](https://github.com/methnen/m-chart/wiki/License)
+[License](https://github.com/methnen/m-chart/blob/master/LICENSE.md)
