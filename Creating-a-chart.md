@@ -8,7 +8,9 @@ In the screenshot you'll see that the user has put two columns of sales data (iP
 
 They could have also put two rows of sales data and simply flipped the **Parse in** setting to **Rows** instead of columns.  Also note that the first two quarters there was no reported iPad sales data.  It's fine to leave values like that blank.  M Chart will set them as a null value in Highcharts and everything will still render fine.
 
-Lets look at a more simple chart:
+## Line, Spline, Area, Column and Bar Charts
+
+Let's look at a relatively simple Spline chart:
 
 ![Spline Chart](https://methnen.com/misc/m-chart/spline.png)
 
@@ -20,9 +22,9 @@ You'll see in this case they entered data in a row versus in a column.  That's r
 
 ![Spline Settings](https://methnen.com/misc/m-chart/spline-settings.png)
 
-Line, Spline, Area, Column, and Bar charts all have roughly the same options available in the settings panel.  One exception is the **Force vertical axis minimum to zero** option which is only available on Line and Spline charts.
+Line, Spline, Area, Column, and Bar charts all have roughly the same options available in the settings panel.  One exception is the **Force vertical axis minimum** option which is only available on Line and Spline charts.
 
-Highcharts tries to always give a little padding above and below the minimum values in a chart.  Most of the time this is a good thing but it's occasionally troublesome. 
+The charting libraries try to always give a little padding above and below the minimum values in a chart.  Most of the time this is a good thing but it's occasionally troublesome. 
 
 Let's pretend that Apple's Q1 2010 sales were only 1 Billion (I know hard to imagine):
 
@@ -32,7 +34,7 @@ Highcharts pads the bottom of the graph and you end up with negative values in t
 
 ![Fixed Y Axis Minimum](https://methnen.com/misc/m-chart/y-axis-min-fixed-example.png)
 
-<a name="vertical-axis-minimum-note"></a>**Note:** In M Chart version 1.4 and later the **Force vertical axis minimum:** option takes a user defineable value (i.e. -20). Highcharts will round down from the defined value to the next displayable tick mark and set the vertical axis minimum to that value.
+<a name="vertical-axis-minimum-note"></a>**Note:** In M Chart version 1.4 and later the **Force vertical axis minimum:** option takes a user defineable value (i.e. -20). The charting library will round down from the defined value to the next displayable tick mark and set the vertical axis minimum to that value.
 
 ## Pie and Polar Charts
 
@@ -47,6 +49,8 @@ The spreadsheet for this data set is quite simple:
 Pie charts also have simplified chart options:
 
 ![Pie Settings](https://methnen.com/misc/m-chart/pie-settings.png)
+
+## Scatter, Bubble, Radar, and Radar Area Charts
 
 See additional instructions for [Scatter and Bubble Charts](https://github.com/methnen/m-chart/wiki/Scatter-and-Bubble-Charts) and [Radar and Radar Area Charts](https://github.com/methnen/m-chart/wiki/Radar-and-Radar-Area-Charts).
 
