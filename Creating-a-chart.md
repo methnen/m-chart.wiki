@@ -56,4 +56,4 @@ See additional instructions for [Scatter and Bubble Charts](https://github.com/m
 
 ## Example Charts
 
-If you'd like to play with some example charts you can download either the [Chart.js](https://methnen.com/misc/m-chart/m-chart-example-charts-chartjs.zip) or [Highcharts](https://methnen.com/misc/m-chart/m-chart-example-charts-highcharts.zip) example files and import them using the [WordPress Importer](https://wordpress.org/plugins/wordpress-importer/) plugin.
+If you'd like to play with some example charts you can download either the [Chart.js Example Files Export](https://methnen.com/misc/m-chart/m-chart-example-charts-chartjs.zip) or [Highcharts  Example Files Export](https://methnen.com/misc/m-chart/m-chart-example-charts-highcharts.zip) and import them using the [WordPress Importer](https://wordpress.org/plugins/wordpress-importer/) plugin.
