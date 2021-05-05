@@ -234,6 +234,8 @@ add_action( 'm_chart_chartjs_colors', 'filter_m_chart_chartjs_colors', 10, 2 );
 
 This is a filter that is triggered when building a Chart.js chart's args and happens immediately after the theme's points are pulled and allows you to override the points.
 
+See the [Chart.js Docs](https://www.chartjs.org/docs/latest/) references for all the possibilities.
+
 - Arguments
 	- `$points`
 		- The array of points
@@ -270,5 +272,3 @@ function filter_m_chart_chartjs_points( $points, $post ) {
 
 add_action( 'm_chart_chartjs_points', 'filter_m_chart_chartjs_points', 10, 2 );
 ```
-
-See the [Chart.js Docs](https://www.chartjs.org/docs/latest/) references for all the possibilities.
