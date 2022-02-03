@@ -10,11 +10,20 @@
 ## Column
 ![Column Chart](https://methnen.com/misc/m-chart/column-chartjs.png)
 
+## Stacked Column
+![Column Chart](https://methnen.com/misc/m-chart/stacked-column.png)
+
 ## Bar
 ![Bar Chart](https://methnen.com/misc/m-chart/bar-chartjs.png)
 
+## Stacked Bar
+![Bar Chart](https://methnen.com/misc/m-chart/stacked-bar.png)
+
 ## Pie
 ![Pie Chart](https://methnen.com/misc/m-chart/pie-chartjs.png)
+
+## Doughnut
+![Doughnut Chart](https://methnen.com/misc/m-chart/doughnut.png)
 
 ## Scatter
 ![Scatter Chart](https://methnen.com/misc/m-chart/scatter-chartjs.png)
