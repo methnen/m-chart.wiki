@@ -18,7 +18,7 @@ The Chart.js support in M Chart starting with version 1.8 supports all of the sa
 
 Version 1.8 of M Chart also adds [theme](https://github.com/methnen/m-chart/wiki/Themes) support.
 
-With these additions Chart.js support and Highcharts support are now basically the same aside from a few minor features (localization (Added in version 1.9), source/attribution, and subtitles (Added in version 1.9) being a few at the time I'm writing this).
+With these additions Chart.js support and Highcharts support are now basically the same aside from a few minor features; localization (Added in version 1.9), source/attribution, and subtitles (Added in version 1.9) being a few at the time I'm writing this.
 
 However, Highcharts remains a more fully featured and extensible charting library.
 
