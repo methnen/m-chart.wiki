@@ -198,7 +198,7 @@ function filter_m_chart_chart_options( $chart_options, $library ) {
 add_filter( 'm_chart_chart_options', 'filter_m_chart_chart_options', 10, 2 );
 ````
 
-### `filter_m_chart_chartjs_colors` ###
+### `m_chart_chartjs_colors` ###
 
 **Available in M Chart v.1.8+**
 
