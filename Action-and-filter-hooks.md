@@ -272,3 +272,93 @@ function filter_m_chart_chartjs_points( $points, $post ) {
 
 add_action( 'm_chart_chartjs_points', 'filter_m_chart_chartjs_points', 10, 2 );
 ```
+
+### `m_chart_enable_highcharts_accessibility` ###
+
+**Available in M Chart Highcharts Library v.1.2.3+**
+
+The [Highcharts Accessibility module](https://www.highcharts.com/docs/accessibility/accessibility-module) is disabled by default.  You can use this filter hook to enable it.
+
+This is a filter that is triggered when rendering a Highcharts chart and the return value determines if the accessibility module will be loaded.
+
+- Arguments
+	- `$enabled`
+		- The boolean to determine if the accessibility module will be loaded
+	- `$post_id`
+		- The WP ID of the chart post
+	- `$context`
+		- Contains 'iframe' when called while rendering a chart embed; Otherwise it is ''.
+- Return value: boolean
+
+```php
+function filter_m_chart_enable_highcharts_accessibility( $enabled, $post_id, $context ) {
+
+	// always make the chart accessible
+	return true;
+
+}
+
+add_filter( 'm_chart_enable_highcharts_accessibility', 'filter_m_chart_enable_highcharts_accessibility', 10, 3 );
+```
+
+### `m_chart_enable_highcharts_export` ###
+
+**Available in M Chart Highcharts Library v.1.2.3+**
+
+The [Highcharts Export module](https://www.highcharts.com/docs/accessibility/accessibility-module) is disabled by default.  You can use this filter hook to enable it.
+
+This filter is triggered when rendering a Highcharts chart and the return value determines if the export module will be loaded.
+
+- Arguments
+	- `$enabled`
+		- The boolean to determine if the export module will be loaded
+	- `$post_id`
+		- The WP ID of the chart post
+	- `$context`
+		- Contains 'iframe' when called while rendering a chart embed; Otherwise it is ''.
+- Return value: boolean
+
+```php
+function filter_m_chart_enable_highcharts_export( $enabled, $post_id, $context ) {
+
+	// don't show export options when embedded
+	if ( $context != 'iframe' ) {
+		$enabled = true;
+	}
+
+	return $enabled;
+
+}
+
+add_filter( 'm_chart_enable_highcharts_export', 'filter_m_chart_enable_highcharts_export', 10, 3 );
+```
+
+### `m_chart_highcharts_available_themes` ###
+
+**Available in M Chart Highcharts Library v.1.2.3+**
+
+This filter is triggered when building the list of themes available for Highcharts charts.  Allows one to programmatically add to, remove from or even modify an existing theme in the list of themes.  If adding a theme, the `file` attribute is optional and the `slug` must be unique between all themes.
+
+- Arguments
+	- `$themes`
+		- The array of themes
+		- Each theme is an object with the following attributes:
+			- `slug`    => unique label (filename without path/extension)
+			- `name`    => display name
+			- `file`    => filename without path
+			- `options` => array of options for theme
+- Return value: array of theme objects
+
+```php
+function filter_m_chart_highcharts_available_themes( $themes ) {
+	foreach ( $themes as $key => $theme ) {
+		if ( $theme->slug != 'the-one-and-only-theme' ) {
+			unset( $themes[$key] );
+		}
+	}
+
+	return $themes;
+}
+
+add_filter( 'm_chart_highcharts_available_themes', 'filter_m_chart_highcharts_available_themes', 10, 1 );
+```
