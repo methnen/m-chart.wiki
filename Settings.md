@@ -7,7 +7,7 @@ M Chart now has a settings panel where you can specify a few things.
 * An image multiplier to control the quality of the chart images that are auto generated
 * An image width control
 * Enable iFrame embeds
-* Default [theme](https://github.com/methnen/m-chart/wiki/Themes)
+* Default CSV delimiter
 * Chart.js Settings
 	* Default [theme](https://github.com/methnen/m-chart/wiki/Themes)
 	* Number format locale
