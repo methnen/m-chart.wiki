@@ -1,9 +1,5 @@
 [Home](https://github.com/methnen/m-chart/wiki)
 
-**Guides**
-
-- [Migrating to v2](https://github.com/methnen/m-chart/wiki/Migrating-to-v2)
-
 **User Documentation**
 
 - [Libraries](https://github.com/methnen/m-chart/wiki/Libraries)
@@ -22,6 +18,10 @@
 
 - [Action and filter hooks](https://github.com/methnen/m-chart/wiki/Action-and-filter-hooks)
 - [Javascript events](https://github.com/methnen/m-chart/wiki/javascript-events)
+
+**Guides**
+
+- [Migrating to v2](https://github.com/methnen/m-chart/wiki/Migrating-to-v2)
 
 **Highcharts Library**
 
