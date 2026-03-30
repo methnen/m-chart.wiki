@@ -16,10 +16,12 @@ Highcharts was the original default library and thus anyone with previous charts
 
 The Chart.js support in M Chart starting with version 1.8 supports all of the same chart types that are supported in Highcharts.
 
-Version 1.8 of M Chart also adds [theme](https://github.com/methnen/m-chart/wiki/Themes) support.
+Further, as of version 1.9 M Chart now supports all of the same features as Highcharts does inside of M Chart with the sole exception being the source/attribution fields.
 
-With these additions Chart.js support and Highcharts support are now basically the same aside from a few minor features; localization (Added in version 1.9), source/attribution, and subtitles (Added in version 1.9) being a few at the time I'm writing this.
+Big strides have been made to Chart.js since it was released and in more recent versions many of the limitations it had, including performance with large data sets, are now gone.
 
-However, Highcharts remains a more fully featured and extensible charting library.
+Going forwards I cannot promise to support all new M Chart features in the Highcharts library though I do plan to do my best to keep the Highcharts library at least functional in new versions of the core plugin.
 
-The main limitation of Highcharts is the [licensing](https://www.highcharts.com/blog/download/) which depending on your use case can require a fairly expensive yearly license fee.
+However, Highcharts remains a more mature charting library and might make sense for some users.
+
+The main issue with Highcharts is the [licensing](https://www.highcharts.com/blog/download/) which depending on your use case can require a fairly expensive yearly license fee.
