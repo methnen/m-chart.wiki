@@ -10,7 +10,7 @@ Starting with **Version 1.7** M Chart supports two graphing libraries.
 
 Highcharts was the original default library and thus anyone with previous charts will need to install it in order for their old charts to continue working.
 
-**Note:** Highcharts is licensed under the CC Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0) Creative Commons license. Essenetially this means it's free to use for non commercial purposes. Otherwise it requries you to [purchase a license](https://shop.highsoft.com/highcharts) from [Highsoft](https://www.highcharts.com/about).
+**Note:** Highcharts is now licensed under their own [Commercial](https://shop.highcharts.com)/[Non Commercial](https://shop.highcharts.com/contact/personal) license. Essenetially this means it's free to use for non commercial purposes **if approved by them**. Otherwise it requries you to [purchase a license](https://shop.highsoft.com/highcharts) from them.
 
 ### Chart.js vs. Highcharts
 
@@ -20,8 +20,6 @@ Further, as of version 1.9 M Chart now supports all of the same features as High
 
 Big strides have been made to Chart.js since it was released and in more recent versions many of the limitations it had, including performance with large data sets, are now gone.
 
-Going forwards I cannot promise to support all new M Chart features in the Highcharts library though I do plan to do my best to keep the Highcharts library at least functional in new versions of the core plugin.
+Because the Highcharts licensing has become increasingly strict and expensive, I strongly recommend sticking with default library unless you really need Highcharts.
 
-However, Highcharts remains a more mature charting library and might make sense for some users.
-
-The main issue with Highcharts is the [licensing](https://www.highcharts.com/blog/download/) which depending on your use case can require a fairly expensive yearly license fee.
+**Further, going forwards I cannot promise to support all new M Chart features in the Highcharts library though I do plan to do my best to keep the Highcharts library at least functional in new versions of the core plugin.**
