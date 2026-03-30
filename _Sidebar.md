@@ -18,6 +18,7 @@
 
 - [Action and filter hooks](https://github.com/methnen/m-chart/wiki/Action-and-filter-hooks)
 - [Javascript events](https://github.com/methnen/m-chart/wiki/javascript-events)
+- [Admin UI Javascript hooks](https://github.com/methnen/m-chart/wiki/Admin-UI-Javascript-hooks)
 
 **Guides**
 
