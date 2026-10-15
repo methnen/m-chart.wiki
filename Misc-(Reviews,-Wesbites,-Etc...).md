@@ -1,8 +1,7 @@
-Have a review or use of M Chart you'd like to link to? Have a site that uses M Chart?
+> **This page has moved.** The M Chart documentation now lives at **[docs.mch.art](https://docs.mch.art)**.
+>
+> ➡️ **[M Chart documentation — docs.mch.art](https://docs.mch.art)**
 
-## Reviews
+Reviews and example sites are no longer collected on this page.
 
-- [Do the Math: The 8 Best WordPress Chart Plugins](https://www.elegantthemes.com/blog/resources/do-the-math-the-8-best-wordpress-chart-plugins)
-- [Review of M Chart in Korean](http://webbuilder.kr/170)
-
-## Sites
+This wiki is no longer maintained and is kept only so existing links keep working.

@@ -1,9 +1,5 @@
-If you'd like to see some examples of the various chart types available please download the WordPress export file below and import it into your WordPress install (using the [WordPress Importer](https://wordpress.org/plugins/wordpress-importer/) plugin):
+> **This page has moved.** The M Chart documentation now lives at **[docs.mch.art](https://docs.mch.art)**.
+>
+> ➡️ **[Example Charts — docs.mch.art/guide/examples.html](https://docs.mch.art/guide/examples.html)**
 
-## Chart.js
-[Example Charts (Chart.js) Export](https://methnen.com/misc/m-chart/m-chart-example-charts-chartjs.zip)
-
-## Highcharts
-[Example Charts (Highcharts) Export](https://methnen.com/misc/m-chart/m-chart-example-charts-highcharts.zip)
-
-When additional chart types are added to M Chart these files will be updated to contain additional examples.
+This wiki is no longer maintained and is kept only so existing links keep working.
